@@ -1,0 +1,215 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #080d16;
+    --surface: #101a29;
+    --cyan: #48d9e8;
+    --text: #eaf2fa;
+    --muted: #8b9bad;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+}
+
+.navbar {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span, .car-icon span {
+    color: var(--cyan);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: var(--cyan);
+}
+
+.status, .eyebrow, .card-number {
+    color: var(--cyan);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    min-height: 570px;
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: var(--cyan);
+}
+
+.hero-description {
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 450px;
+    font-size: 14px;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 22px;
+    background: var(--cyan);
+    color: #071019;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    border-radius: 3px;
+}
+
+.hero-visual {
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.orbit {
+    position: absolute;
+    border: 1px solid #48d9e833;
+    border-radius: 50%;
+}
+
+.orbit-one {
+    width: 270px;
+    height: 270px;
+}
+
+.orbit-two {
+    width: 190px;
+    height: 190px;
+}
+
+.car-icon {
+    font-size: 35px;
+    font-weight: 800;
+    z-index: 2;
+}
+
+.node {
+    position: absolute;
+    background: var(--surface);
+    border: 1px solid #48d9e855;
+    padding: 10px 15px;
+    color: var(--cyan);
+    font-size: 12px;
+}
+
+.node-one { top: 35px; left: 10%; }
+.node-two { bottom: 35px; left: 12%; }
+.node-three { right: 5%; top: 45%; }
+
+.networks, .realtime, .standards {
+    padding: 90px 10%;
+    border-top: 1px solid #ffffff12;
+}
+
+.networks h2, .realtime h2, .standards h2 {
+    font-size: 32px;
+    margin: 20px 0 35px;
+}
+
+.network-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.network-card {
+    background: var(--surface);
+    border: 1px solid #ffffff12;
+    padding: 30px;
+    min-height: 190px;
+    transition: .3s;
+}
+
+.network-card:hover {
+    border-color: var(--cyan);
+    transform: translateY(-5px);
+}
+
+.network-card h3 {
+    font-size: 27px;
+    margin: 25px 0 8px;
+}
+
+.network-card p, .realtime p, .standards p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--cyan);
+    font-size: 11px;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #ffffff12;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 750px) {
+    .navbar { padding: 0 5%; }
+    nav { gap: 10px; }
+    nav a { font-size: 10px; }
+    .status { display: none; }
+    .hero { grid-template-columns: 1fr; padding: 70px 7%; }
+    .hero-visual { height: 270px; }
+    .network-grid { grid-template-columns: 1fr; }
+    .networks, .realtime, .standards { padding: 65px 7%; }
+}
