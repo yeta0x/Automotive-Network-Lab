@@ -1,92 +1,91 @@
-
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Automotive Network Lab</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220"><meta name="description" content="مرجع آموزشی شبکه‌های درون‌خودرویی CAN، LIN و FlexRay و سیستم‌های بی‌درنگ">
+  <title>شبکه‌های درون‌خودرویی | Automotive Network Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><script src="js/main.js" defer></script>
 </head>
 <body>
-
-    <header class="navbar">
-        <a href="#" class="logo">AUTO<span>NET</span></a>
-        <nav>
-            <a href="#overview">Overview</a>
-            <a href="#networks">Networks</a>
-            <a href="#realtime">Real-Time</a>
-            <a href="#standards">Standards</a>
-        </nav>
-        <span class="status">SYSTEM ONLINE</span>
-    </header>
-
-    <main>
-        <section class="hero" id="overview">
-            <div class="hero-content">
-                <p class="eyebrow">EMBEDDED SYSTEMS / AUTOMOTIVE</p>
-                <h1>Inside the<br><span>Automotive Network</span></h1>
-                <p class="hero-description">
-                    Exploring in-vehicle communication protocols
-                    and real-time systems powering modern vehicles.
-                </p>
-                <a href="#networks" class="explore-btn">EXPLORE NETWORKS ↗</a>
-            </div>
-            <div class="hero-visual">
-                <div class="orbit orbit-one"></div>
-                <div class="orbit orbit-two"></div>
-                <div class="car-icon">AUTO<span>NET</span></div>
-                <div class="node node-one">CAN</div>
-                <div class="node node-two">LIN</div>
-                <div class="node node-three">FLEXRAY</div>
-            </div>
-        </section>
-
-        <section class="networks" id="networks">
-            <p class="eyebrow">COMMUNICATION PROTOCOLS</p>
-            <h2>Three Networks. One Vehicle.</h2>
-            <div class="network-grid">
-                <article class="network-card">
-                    <span class="card-number">01 / PROTOCOL</span>
-                    <h3>CAN Bus</h3>
-                    <p>Controller Area Network</p>
-                    <span class="card-link">EXPLORE ↗</span>
-                </article>
-                <article class="network-card">
-                    <span class="card-number">02 / PROTOCOL</span>
-                    <h3>LIN Bus</h3>
-                    <p>Local Interconnect Network</p>
-                    <span class="card-link">EXPLORE ↗</span>
-                </article>
-                <article class="network-card">
-                    <span class="card-number">03 / PROTOCOL</span>
-                    <h3>FlexRay</h3>
-                    <p>Time-Triggered Communication</p>
-                    <span class="card-link">EXPLORE ↗</span>
-                </article>
-            </div>
-        </section>
-
-        <section class="realtime" id="realtime">
-            <p class="eyebrow">TIME-CRITICAL COMPUTING</p>
-            <h2>Real-Time Systems in Vehicles</h2>
-            <p>
-                In automotive systems, delivering the correct data
-                at the correct time can be just as important as
-                delivering the data itself.
-            </p>
-        </section>
-
-        <section class="standards" id="standards">
-            <p class="eyebrow">INDUSTRY FRAMEWORK</p>
-            <h2>Standards & Reliability</h2>
-            <p>Exploring automotive communication and functional safety standards.</p>
-        </section>
-    </main>
-
-    <footer>
-        <p>AUTOMOTIVE NETWORK LAB — REAL-TIME SYSTEMS</p>
-    </footer>
-
-    <script src="js/main.js"></script>
-</body>
-</html>
+<a class="skip" href="#main">رفتن به محتوای اصلی</a>
+<header class="site-header"><a class="brand" href="#home"><span class="brand-icon">AN</span><span><b>Automotive</b><small>NETWORK SYSTEMS</small></span></a>
+<button class="menu-toggle" id="menu-toggle" aria-label="باز کردن فهرست" aria-expanded="false">☰</button>
+<nav class="nav" id="nav"><a href="#overview">معرفی</a><a href="#architecture">معماری</a><a href="#protocols">پروتکل‌ها</a><a href="#realtime">بی‌درنگ</a><a href="#software">معماری ECU</a><a href="#standards">استانداردها</a></nav>
+<a class="header-link" href="#references">مراجع <span>↗</span></a></header>
+<div class="reading-line"><span id="reading-progress"></span></div>
+<main id="main">
+<section class="hero section-wrap" id="home">
+ <div class="hero-copy"><div class="kicker"><i></i> EMBEDDED & REAL-TIME SYSTEMS <span class="kicker-line"></span></div>
+ <h1>شبکه‌های<br><em>درون‌خودرویی</em></h1>
+ <p class="hero-lead">معماری ارتباطی خودروهای مدرن؛ از تبادل پیام میان واحدهای الکترونیکی تا تضمین رفتار زمانی سامانه‌های کنترلی.</p>
+ <div class="hero-tags"><span>CAN</span><span>LIN</span><span>FlexRay</span><span>Real-Time</span></div>
+ <div class="course-meta"><div><small>نام درس</small><strong>سیستم‌های نهفته و بی‌درنگ</strong></div><div><small>استاد</small><strong>اسداله وکیلی</strong></div></div>
+ <a class="text-link" href="#overview">کاوش موضوع <b>←</b></a></div>
+ <div class="hero-art" aria-label="نمای مفهومی شبکه ارتباطی خودرو"><div class="art-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="center-node"><span class="car-line">▱</span><b>VEHICLE</b><small>CONTROL NETWORK</small></div>
+ <div class="art-node node-can"><i></i><b>CAN</b><small>CONTROL</small></div><div class="art-node node-lin"><i></i><b>LIN</b><small>BODY</small></div><div class="art-node node-fr"><i></i><b>FLEXRAY</b><small>DETERMINISTIC</small></div><div class="art-connector c1"></div><div class="art-connector c2"></div><div class="art-connector c3"></div><div class="art-coordinate">FIG. 01 <span>NETWORK OVERVIEW</span></div></div>
+ <div class="hero-bottom"><span>IN-VEHICLE COMMUNICATION</span><span>01 — 10</span></div>
+</section>
+<section class="content-section" id="overview"><div class="section-wrap">
+ <div class="section-top"><div><span class="section-kicker">01 / INTRODUCTION</span><h2>چرا خودرو به شبکه نیاز دارد؟</h2></div><span class="section-number">01</span></div>
+ <p class="section-intro">خودروی امروزی مجموعه‌ای از سامانه‌های الکترونیکی هماهنگ است. شبکه‌های درون‌خودرویی بستری مشترک برای تبادل داده میان این سامانه‌ها فراهم می‌کنند.</p>
+ <div class="intro-layout"><div class="intro-text"><p>هر واحد کنترل الکترونیکی یا <bdi>ECU</bdi> بخشی از عملکرد خودرو را مدیریت می‌کند؛ از کنترل موتور و ترمز گرفته تا تجهیزات رفاهی. این واحدها برای تصمیم‌گیری به اطلاعات یکدیگر نیاز دارند.</p><p>اگر هر واحد برای ارتباط با تمام واحدهای دیگر به سیم‌کشی مستقل نیاز داشته باشد، پیچیدگی، وزن و هزینه مجموعه افزایش می‌یابد. استفاده از شبکه ارتباطی، امکان اشتراک‌گذاری داده را از طریق مسیرهای مشخص فراهم می‌کند.</p><div class="note"><b>نکته معماری</b><p>شبکه، فقط سیم مشترک نیست؛ مجموعه‌ای از قواعد برای قالب پیام، دسترسی به رسانه، تشخیص خطا و زمان‌بندی تبادل اطلاعات است.</p></div></div>
+ <div class="metric-stack"><div class="metric"><strong>ECU</strong><span>واحدهای کنترل الکترونیکی</span><small>پردازش و کنترل عملکردها</small></div><div class="metric"><strong>BUS</strong><span>گذرگاه ارتباطی</span><small>مسیر مشترک تبادل داده</small></div><div class="metric"><strong>GATEWAY</strong><span>دروازه ارتباطی</span><small>پیوند میان شبکه‌ها</small></div></div></div>
+ </div></section>
+<section class="content-section alt" id="architecture"><div class="section-wrap">
+ <div class="section-top"><div><span class="section-kicker">02 / VEHICLE ARCHITECTURE</span><h2>معماری شبکه در خودرو</h2></div><span class="section-number">02</span></div>
+ <p class="section-intro">در یک معماری نمونه، واحدهای کنترل با توجه به نیازهای ارتباطی و زمانی خود به شبکه‌های متفاوت متصل می‌شوند. گیت‌وی می‌تواند تبادل پیام میان این بخش‌ها را مدیریت کند.</p>
+ <div class="architecture"><div class="diagram-panel"><div class="panel-heading"><span>INTERACTIVE NETWORK MAP</span><span class="status"><i></i> SCHEMATIC VIEW</span></div>
+ <div class="network-map"><svg class="wires" viewBox="0 0 760 430" preserveAspectRatio="none" aria-hidden="true"><path class="wire can-wire" d="M380 210 H145 V95 M380 210 H615 V95 M380 210 V350 H145 M380 210 V350 H615"/><path class="wire lin-wire" d="M145 95 V25 H45 M145 95 V25 H245 M615 95 V25 H515 M615 95 V25 H715"/><path class="wire fr-wire" d="M380 210 H380 V350"/></svg>
+ <button class="node gateway selected" data-node="gateway"><b>GATEWAY</b><small>Central routing</small></button><button class="node engine" data-node="engine"><b>ENGINE ECU</b><small>Powertrain</small></button><button class="node abs" data-node="abs"><b>ABS / ESC</b><small>Brake control</small></button><button class="node body" data-node="body"><b>BODY ECU</b><small>Comfort systems</small></button><button class="node sensor" data-node="sensor"><b>SENSORS</b><small>Input signals</small></button><button class="node chassis" data-node="chassis"><b>CHASSIS ECU</b><small>Motion control</small></button><span class="bus-label can-label">CAN</span><span class="bus-label lin-label">LIN</span><span class="bus-label fr-label">FLEXRAY</span></div>
+ <div class="map-legend"><span><i class="dot can-dot"></i> CAN</span><span><i class="dot lin-dot"></i> LIN</span><span><i class="dot fr-dot"></i> FlexRay</span></div></div>
+ <aside class="node-detail" aria-live="polite"><span class="detail-eyebrow">NODE PROFILE / <bdi id="node-code">GATEWAY</bdi></span><h3 id="node-title">دروازه ارتباطی</h3><p id="node-desc">گیت‌وی پیام‌ها را میان شبکه‌ها یا دامنه‌های مختلف خودرو منتقل می‌کند. ممکن است وظایفی مانند فیلترکردن، مسیریابی یا تبدیل قالب پیام را انجام دهد.</p><div class="detail-rule"></div><small>نقش در معماری</small><p class="detail-role" id="node-role">ایجاد ارتباط کنترل‌شده میان بخش‌های مستقل شبکه.</p><span class="select-hint">برای مشاهده جزئیات، گره دیگری را انتخاب کنید.</span></aside></div>
+ <p class="caption">شکل ۱ — دیاگرام مفهومی است؛ توپولوژی، تعداد ECUها و تخصیص پروتکل‌ها در خودروهای واقعی به طراحی سازنده وابسته است.</p>
+ </div></section>
+<section class="content-section" id="protocols"><div class="section-wrap">
+ <div class="section-top"><div><span class="section-kicker">03 / COMMUNICATION PROTOCOLS</span><h2>سه پروتکل، سه نوع نیاز</h2></div><span class="section-number">03</span></div>
+ <p class="section-intro">CAN، LIN و FlexRay از نظر شیوه دسترسی به رسانه، پیچیدگی، نرخ انتقال و میزان پیش‌بینی‌پذیری تفاوت دارند. انتخاب آن‌ها به نیاز سامانه بستگی دارد.</p>
+ <div class="protocol-tabs" role="tablist" aria-label="انتخاب پروتکل"><button class="protocol-tab active" data-protocol="can" role="tab" aria-selected="true">CAN <small>01</small></button><button class="protocol-tab" data-protocol="lin" role="tab" aria-selected="false">LIN <small>02</small></button><button class="protocol-tab" data-protocol="flexray" role="tab" aria-selected="false">FlexRay <small>03</small></button></div>
+ <article class="protocol-detail" id="protocol-detail"><div class="protocol-main"><div class="protocol-title"><span class="protocol-symbol">C</span><div><span class="section-kicker">CONTROLLER AREA NETWORK</span><h3>شبکه CAN</h3></div></div><p id="protocol-description">CAN یک پروتکل چندگرهی است که در آن پیام‌ها با شناسه مشخص می‌شوند. شناسه علاوه بر شناسایی پیام، اولویت دسترسی به گذرگاه را تعیین می‌کند. در صورت ارسال هم‌زمان، مکانیزم داوری غیرمخرب اجازه می‌دهد پیام دارای اولویت بالاتر ادامه دهد.</p><div class="protocol-facts"><div><small>دسترسی به رسانه</small><b id="protocol-access">Arbitration بر اساس شناسه</b></div><div><small>نرخ انتقال نامی</small><b id="protocol-rate">تا 1 Mbit/s در CAN کلاسیک</b></div><div><small>کاربرد متداول</small><b id="protocol-use">پیشرانه، شاسی و کنترل بدنه</b></div></div></div>
+ <div class="protocol-side"><span class="side-label">TECHNICAL NOTES</span><div id="protocol-points"><button class="disclosure" aria-expanded="false"><span>ساختار فریم و شناسه پیام</span><b>+</b></button><div class="disclosure-body">فریم داده CAN شامل فیلدهایی مانند SOF، Arbitration، Control، Data، CRC، ACK و EOF است. شناسه می‌تواند در قالب استاندارد ۱۱ بیتی یا توسعه‌یافته ۲۹ بیتی باشد.</div><button class="disclosure" aria-expanded="false"><span>تشخیص خطا و محدودیت‌ها</span><b>+</b></button><div class="disclosure-body">CAN از سازوکارهایی مانند Bit Monitoring، Bit Stuffing، CRC و Error Frame برای تشخیص خطا استفاده می‌کند. تأخیر پیام به بار گذرگاه و اولویت پیام‌ها وابسته است.</div></div></div></article>
+ <div class="comparison-block"><div class="comparison-heading"><h3>مقایسه فنی پروتکل‌ها</h3><span>PROTOCOL COMPARISON</span></div><div class="table-scroll"><table><thead><tr><th>ویژگی</th><th>CAN</th><th>LIN</th><th>FlexRay</th></tr></thead><tbody><tr><th>ساختار دسترسی</th><td>داوری مبتنی بر شناسه</td><td>زمان‌بندی توسط Master</td><td>چرخه ایستا و پویا</td></tr><tr><th>نرخ انتقال</th><td>تا 1 Mbit/s کلاسیک</td><td>تا 20 kbit/s</td><td>تا 10 Mbit/s در هر کانال</td></tr><tr><th>پیچیدگی نسبی</th><td>متوسط</td><td>کم</td><td>زیاد</td></tr><tr><th>کاربرد نمونه</th><td>کنترل و هماهنگی ECUها</td><td>تجهیزات بدنه</td><td>کنترل‌های زمان‌حساس</td></tr></tbody></table></div><p class="caption">مقادیر، مشخصات متداول خانواده پروتکل‌ها هستند؛ قابلیت‌ها و نرخ واقعی به نسخه و پیاده‌سازی بستگی دارد.</p></div>
+ </div></section>
+<section class="content-section alt" id="realtime"><div class="section-wrap">
+ <div class="section-top"><div><span class="section-kicker">04 / REAL-TIME COMPUTING</span><h2>سیستم‌های بی‌درنگ</h2></div><span class="section-number">04</span></div>
+ <p class="section-intro">در سیستم بی‌درنگ، زمان تولید پاسخ بخشی از درستی عملکرد است. نتیجه‌ای که پس از مهلت تعیین‌شده برسد، ممکن است حتی با وجود محاسبه صحیح، دیگر قابل استفاده نباشد.</p>
+ <div class="realtime-grid"><div class="realtime-copy"><h3>چه چیزی باید در زمان مناسب رخ دهد؟</h3><p>هر وظیفه می‌تواند زمان اجرای مشخص و یک مهلت نهایی یا <bdi>Deadline</bdi> داشته باشد. برای تحلیل رفتار زمانی، تنها زمان اجرای پردازنده کافی نیست؛ تأخیر ارتباطی، انتظار در صف و زمان واکنش عملگر نیز اهمیت دارند.</p><div class="term-list"><div><b>Latency</b><span>مدت تأخیر میان رخداد و پاسخ</span></div><div><b>Jitter</b><span>تغییرپذیری زمان‌بندی یا تأخیر</span></div><div><b>Response Time</b><span>زمان سپری‌شده تا تکمیل پاسخ</span></div><div><b>Deadline</b><span>آخرین زمان مجاز برای تکمیل</span></div></div></div>
+ <div class="timeline-card"><div class="timeline-head"><b>DEADLINE ANALYSIS</b><span>نمونه مفهومی</span></div><div class="timeline"><div class="timeline-row"><label>اجرای به‌موقع</label><div class="track"><i class="task task-ok"></i><i class="deadline"></i></div><small>پاسخ پیش از مهلت</small></div><div class="timeline-row"><label>اجرای دیرهنگام</label><div class="track"><i class="task task-late"></i><i class="deadline"></i></div><small>تکمیل پس از مهلت</small></div><div class="timeline-axis"><span>شروع</span><span>زمان</span><span>Deadline</span></div></div><div class="timeline-note"><i></i> در سامانه‌های ایمنی‌حساس، ازدست‌رفتن مهلت می‌تواند پیامد جدی داشته باشد.</div></div></div>
+ <div class="realtime-types"><article><span class="type-index">01</span><div><h3>Hard Real-Time</h3><p>ازدست‌رفتن مهلت می‌تواند شکست سامانه یا پیامد ایمنی ایجاد کند؛ مانند برخی عملکردهای کنترلی حیاتی.</p></div><span class="type-pill hard">سخت</span></article><article><span class="type-index">02</span><div><h3>Firm Real-Time</h3><p>نتیجه دیرهنگام ارزش کاربردی خود را از دست می‌دهد، اما الزاماً موجب فاجعه نمی‌شود.</p></div><span class="type-pill firm">باارزش محدود</span></article><article><span class="type-index">03</span><div><h3>Soft Real-Time</h3><p>تأخیر کیفیت سرویس را کاهش می‌دهد، اما پاسخ دیرهنگام هنوز ممکن است تا حدی مفید باشد.</p></div><span class="type-pill soft">نرم</span></article></div>
+ </div></section>
+<section class="content-section" id="software"><div class="section-wrap">
+ <div class="section-top"><div><span class="section-kicker">05 / ECU HARDWARE & SOFTWARE</span><h2>معماری سخت‌افزاری و نرم‌افزاری ECU</h2></div><span class="section-number">05</span></div>
+ <p class="section-intro">واحد کنترل الکترونیکی از اجزای سخت‌افزاری و لایه‌های نرم‌افزاری تشکیل می‌شود که با همکاری یکدیگر داده را دریافت، پردازش و به فرمان کنترلی تبدیل می‌کنند.</p>
+ <div class="ecu-stack"><div class="stack-label">SOFTWARE</div><button class="stack-layer" data-layer="app"><span>01</span><b>Application Software</b><small>منطق کنترلی و عملکردهای خودرو</small><i>+</i></button><div class="stack-info" data-info="app">وظایف کاربردی مانند محاسبه فرمان موتور، پایش وضعیت یا مدیریت تجهیزات را اجرا می‌کند. این وظایف بر اساس نیاز سامانه طراحی می‌شوند.</div><button class="stack-layer" data-layer="rte"><span>02</span><b>RTE / Middleware</b><small>واسط ارتباطی میان اجزای نرم‌افزار</small><i>+</i></button><div class="stack-info" data-info="rte">در معماری AUTOSAR Classic، محیط زمان اجرا (RTE) ارتباط میان نرم‌افزارهای کاربردی و نرم‌افزار پایه را فراهم می‌کند.</div><button class="stack-layer" data-layer="bsw"><span>03</span><b>Basic Software & RTOS</b><small>زمان‌بندی، سرویس‌ها و درایورها</small><i>+</i></button><div class="stack-info" data-info="bsw">نرم‌افزار پایه شامل سرویس‌ها، لایه انتزاع سخت‌افزار و درایورهاست. سیستم‌عامل بی‌درنگ نیز اجرای وظایف، وقفه‌ها و همگام‌سازی را مدیریت می‌کند.</div><div class="stack-divider"><span>HARDWARE</span></div><button class="stack-layer hardware" data-layer="mcu"><span>04</span><b>Microcontroller / CPU</b><small>پردازش دستورها و مدیریت ورودی/خروجی</small><i>+</i></button><div class="stack-info" data-info="mcu">میکروکنترلر شامل هسته پردازشی و معمولاً حافظه و واحدهای جانبی است. انتخاب آن به بار محاسباتی، الزامات ایمنی و رابط‌های موردنیاز وابسته است.</div><button class="stack-layer hardware" data-layer="transceiver"><span>05</span><b>Communication Transceiver</b><small>رابط الکتریکی شبکه CAN / LIN / FlexRay</small><i>+</i></button><div class="stack-info" data-info="transceiver">ترنسیور سیگنال منطقی کنترل‌کننده را به سیگنال الکتریکی مناسب گذرگاه تبدیل می‌کند و برعکس. ترنسیور با کنترل‌کننده پروتکل یکسان نیست.</div></div>
+ <div class="architecture-note"><b>AUTOSAR Classic</b><p>یک معماری نرم‌افزاری استانداردشده برای ECUهای نهفته و زمان‌حساس است که لایه‌های Application، RTE و Basic Software را از هم تفکیک می‌کند. AUTOSAR پروتکل شبکه نیست و جایگزین CAN یا LIN نمی‌شود.</p></div>
+ </div></section>
+<section class="content-section alt" id="scheduling"><div class="section-wrap">
+ <div class="section-top"><div><span class="section-kicker">06 / SCHEDULING</span><h2>زمان‌بندی وظایف و پیام‌ها</h2></div><span class="section-number">06</span></div>
+ <p class="section-intro">زمان‌بند پردازنده تعیین می‌کند کدام وظیفه اجرا شود؛ پروتکل شبکه نیز قواعد دسترسی و انتقال پیام را مشخص می‌کند. این دو سطح باید جداگانه تحلیل شوند.</p>
+ <div class="schedule-layout"><div class="schedule-tabs" role="tablist"><button class="schedule-tab active" data-schedule="rm">Rate Monotonic</button><button class="schedule-tab" data-schedule="edf">Earliest Deadline First</button><button class="schedule-tab" data-schedule="cyclic">Cyclic Executive</button></div><div class="schedule-content"><span class="section-kicker" id="schedule-tag">FIXED PRIORITY</span><h3 id="schedule-title">Rate Monotonic Scheduling</h3><p id="schedule-desc">در روش Rate Monotonic، وظیفه‌ای که دوره تناوب کوتاه‌تری دارد، اولویت ثابت بالاتری دریافت می‌کند. این روش برای مجموعه‌ای از وظایف دوره‌ای با فرض‌های مشخص قابل تحلیل است.</p><div class="schedule-example" id="schedule-example"><div><span>Task A</span><i style="--w:28%"></i><small>دوره کوتاه‌تر</small></div><div><span>Task B</span><i style="--w:62%"></i><small>دوره بلندتر</small></div></div></div></div>
+ <div class="distinction"><span>تفکیک مفهومی</span><p><b>زمان‌بندی وظایف پردازنده</b> با <b>زمان‌بندی انتقال پیام در شبکه</b> یکی نیست. برای مثال، Arbitration در CAN رقابت پیام‌ها برای دسترسی به گذرگاه را حل می‌کند؛ نه انتخاب Task بعدی پردازنده را.</p></div>
+ </div></section>
+<section class="content-section" id="standards"><div class="section-wrap">
+ <div class="section-top"><div><span class="section-kicker">07 / STANDARDS & FRAMEWORKS</span><h2>استانداردها و چارچوب‌های مرتبط</h2></div><span class="section-number">07</span></div>
+ <p class="section-intro">استانداردها مشخصات فنی و قواعد مشترک را تعریف می‌کنند. باید میان استاندارد ارتباطی، چارچوب نرم‌افزاری و استاندارد ایمنی تفاوت قائل شد.</p>
+ <div class="standard-list"><article><span class="standard-code">ISO 11898</span><div><h3>Controller Area Network (CAN)</h3><p>خانواده استانداردهای مرتبط با CAN؛ شامل لایه پیوند داده و جنبه‌های لایه فیزیکی در بخش‌های مربوط.</p></div><a href="https://www.iso.org/search.html?q=ISO%2011898" target="_blank" rel="noopener">ISO ↗</a></article><article><span class="standard-code">ISO 17987</span><div><h3>Local Interconnect Network (LIN)</h3><p>خانواده استانداردهای LIN، شامل الزامات و مشخصات پروتکل، لایه انتقال و لایه فیزیکی.</p></div><a href="https://www.iso.org/search.html?q=ISO%2017987" target="_blank" rel="noopener">ISO ↗</a></article><article><span class="standard-code">ISO 17458</span><div><h3>FlexRay Communication System</h3><p>خانواده استانداردهای مربوط به ارتباط FlexRay و مشخصات پروتکل و لایه‌های آن.</p></div><a href="https://www.iso.org/search.html?q=ISO%2017458" target="_blank" rel="noopener">ISO ↗</a></article><article><span class="standard-code">AUTOSAR</span><div><h3>Automotive Open System Architecture</h3><p>چارچوبی برای معماری نرم‌افزار خودرو و استانداردسازی رابط‌ها و اجزای نرم‌افزاری ECU.</p></div><a href="https://www.autosar.org/" target="_blank" rel="noopener">Official ↗</a></article><article><span class="standard-code">ISO 26262</span><div><h3>Road Vehicles — Functional Safety</h3><p>استاندارد ایمنی عملکردی سامانه‌های الکتریکی و الکترونیکی خودرو؛ نه یک استاندارد تعریف پروتکل شبکه.</p></div><a href="https://www.iso.org/standard/68383.html" target="_blank" rel="noopener">ISO ↗</a></article></div>
+ </div></section>
+<section class="content-section alt" id="case-study"><div class="section-wrap">
+ <div class="section-top"><div><span class="section-kicker">08 / SYSTEM-LEVEL VIEW</span><h2>از حسگر تا عملگر؛ یک زنجیره کامل</h2></div><span class="section-number">08</span></div>
+ <p class="section-intro">برای ارزیابی رفتار بی‌درنگ، باید کل مسیر داده و کنترل بررسی شود؛ از لحظه اندازه‌گیری تا اجرای فرمان، نه فقط زمان انتقال روی شبکه.</p>
+ <div class="flow-chain"><div class="flow-step"><span>01</span><b>Sensor</b><small>اندازه‌گیری وضعیت</small></div><i>←</i><div class="flow-step"><span>02</span><b>Input ECU</b><small>دریافت و پردازش</small></div><i>←</i><div class="flow-step network-step"><span>03</span><b>Network</b><small>انتقال پیام</small></div><i>←</i><div class="flow-step"><span>04</span><b>Control ECU</b><small>محاسبه فرمان</small></div><i>←</i><div class="flow-step"><span>05</span><b>Actuator</b><small>اجرای فرمان</small></div></div>
+ <div class="system-insight"><span>END-TO-END RESPONSE TIME</span><p>زمان پاسخ کل سامانه می‌تواند شامل زمان نمونه‌برداری، انتظار و اجرای وظیفه، تأخیر شبکه، پردازش گیرنده و پاسخ عملگر باشد. رعایت Deadline به تحلیل مجموع این تأخیرها وابسته است.</p></div>
+ </div></section>
+<section class="content-section" id="references"><div class="section-wrap">
+ <div class="section-top"><div><span class="section-kicker">09 / REFERENCES</span><h2>منابع و مراجع</h2></div><span class="section-number">09</span></div>
+ <p class="section-intro">برای مطالعه دقیق‌تر مشخصات پروتکل‌ها و چارچوب‌های نرم‌افزاری، مستندات رسمی و منابع دانشگاهی زیر نقطه شروع مناسبی هستند.</p>
+ <div class="reference-grid"><a href="https://www.iso.org/search.html?q=ISO%2011898" target="_blank" rel="noopener"><small>STANDARD / CAN</small><b>ISO 11898</b><span>Road vehicles — Controller area network ↗</span></a><a href="https://www.iso.org/search.html?q=ISO%2017987" target="_blank" rel="noopener"><small>STANDARD / LIN</small><b>ISO 17987</b><span>Road vehicles — LIN ↗</span></a><a href="https://www.iso.org/search.html?q=ISO%2017458" target="_blank" rel="noopener"><small>STANDARD / FLEXRAY</small><b>ISO 17458</b><span>Road vehicles — FlexRay ↗</span></a><a href="https://www.autosar.org/standards/classic-platform" target="_blank" rel="noopener"><small>SOFTWARE ARCHITECTURE</small><b>AUTOSAR Classic</b><span>Official platform documentation ↗</span></a><a href="https://www.iso.org/standard/68383.html" target="_blank" rel="noopener"><small>FUNCTIONAL SAFETY</small><b>ISO 26262</b><span>Road vehicles — Functional safety ↗</span></a><a href="https://www.crcpress.com/Automotive-Embedded-Systems-Handbook/Navet-Simonot-Lion/p/book/9780849380266" target="_blank" rel="noopener"><small>ACADEMIC BOOK</small><b>Automotive Embedded Systems Handbook</b><span>Edited by N. Navet & F. Simonot-Lion ↗</span></a></div>
+ </div></section>
+</main>
+<footer class="site-footer"><div class="footer-top"><span>IN-VEHICLE NETWORKS / EMBEDDED SYSTEMS</span><a href="#home">بازگشت به بالا ↑</a></div><div class="signature"><small>DESIGNED &amp; DEVELOPED BY</small><a href="https://t.me/Co_orpse" target="_blank" rel="noopener noreferrer">Yekta Hasanzadeh</a></div><div class="footer-bottom"><span>© 2026</span><span>CAN · LIN · FlexRay · REAL-TIME</span></div></footer>
+</body></html>
